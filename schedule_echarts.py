@@ -98,7 +98,7 @@ def main():
         '<h2>Production Schedule (ECharts)</h2>\n'
         '<p>Makespan: ' + str(makespan) + ' hours | Total changeover: ' + str(round(total_changeover, 2)) + ' hours</p>\n'
         '<div id="chart"></div>\n'
-        '<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>\n'
+        '<script src="node_modules/echarts/dist/echarts.min.js"></script>\n'
         '<script>\n'
         'var option = ' + json.dumps(option, ensure_ascii=False) + ';\n'
         "echarts.init(document.getElementById('chart'), option).setOption(option);\n"
