@@ -34,7 +34,11 @@ The resulting Gantt chart has the structure: left side = machines M1~M10 (one ro
 
 - The changeover matrix contains two-decimal values (e.g., 0.75), so it is scaled by ×100.
 - Phase 1 (min makespan) was not proven optimal within 60 s (bound 113.0 h vs found ~115.75 h); total changeover 26.00 h is minimal subject to the found makespan.
-- Files: `schedule_svg.py` (main script), `production_gantt.html` (output), `Production_Schedule_Summary.docx` (detailed summary), `Production_Schedule_Package.zip` (package), `LICENSE` (MIT).
+- Files: `schedule_svg.py` (main script), `production_gantt.html` (output), `Production_Schedule_Summary.docx` (detailed summary), `Production_Schedule_Package.zip` (package), `LICENSE` (MIT), `schedule_echarts.py` (ECharts 版脚本), `production_gantt_echarts.html` (ECharts 版输出).
+
+## ECharts 版本
+
+`schedule_echarts.py` 会输出 `production_gantt_echarts.html`（ECharts Gantt：y 轴 M1~M10，x 轴时间，每条条上通过 text 系列显示订单号）。HTML 通过 CDN 加载 echarts（需要网络）。
 
 Created by 周峥 with SubQ Savant 1.4
 
