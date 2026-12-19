@@ -36,6 +36,8 @@ The resulting Gantt chart has the structure: left side = machines M1~M10 (one ro
 - Phase 1 (min makespan) was not proven optimal within 60 s (bound 113.0 h vs found ~115.75 h); total changeover 26.00 h is minimal subject to the found makespan.
 - Files: `schedule_svg.py` (main script), `production_gantt.html` (output), `Production_Schedule_Summary.docx` (detailed summary), `Production_Schedule_Package.zip` (package), `LICENSE` (MIT).
 
+Created by 周峥 with SubQ Savant 1.4
+
 ## Usage
 
 Run `schedule_svg.py` with the PyCharm venv Python; it prints the schedule summary and writes `production_gantt.html` (opening it in a browser).
